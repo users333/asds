@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aurora Tech — Soluții moderne</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">Aurora<span>Tech</span></a>
+
+      <!-- checkbox menu (CSS-only) -->
+      <input id="nav-toggle" type="checkbox" class="nav-toggle" aria-hidden="true" />
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+      </label>
+
+      <nav class="nav">
+        <a href="#home">Acasă</a>
+        <a href="#servicii">Servicii</a>
+        <a href="#despre">Despre</a>
+        <a href="#reclama">Reclamă</a>
+        <a href="#contact" class="cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Soluții digitale care accelerează afacerea</h1>
+          <p>Design modern, implementare rapidă și suport dedicat. Transformăm ideile în produse digitale scalabile.</p>
+          <p class="hero-actions">
+            <a href="#servicii" class="btn">Vezi serviciile</a>
+            <a href="#reclama" class="btn ghost">Despre companie</a>
+          </p>
+        </div>
+        <div class="hero-card">
+  <img src="1sees.png" alt="Prezentare aplicație" />
+</div>
+
+    </section>
+
+    <section id="servicii" class="section">
+      <div class="container">
+        <h2 class="section-title">Serviciile noastre</h2>
+        <p class="muted">De la consultanță și UX până la aplicații scalabile — oferim pachete complete.</p>
+
+        <div class="cards">
+          <article class="card">
+            <h3>Dezvoltare web</h3>
+            <p>Site-uri rapide, accesibile și optimizate pentru conversii.</p>
+          </article>
+
+          <article class="card">
+            <h3>Design & UX</h3>
+            <p>Interfețe intuitive testate cu utilizatorii pentru rezultate reale.</p>
+          </article>
+
+          <article class="card">
+            <h3>Consultanță tehnică</h3>
+            <p>Arhitecturi scalabile, evaluări de securitate și optimizare costuri.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="despre" class="section alt">
+      <div class="container">
+        <h2 class="section-title">Despre Aurora Tech</h2>
+        <div class="about-grid">
+          <p>Suntem o echipă mică și agilă, pasionată de produse digitale. Ne concentrăm pe rezultate măsurabile și relații de lungă durată cu clienții noștri.</p>
+          <ul>
+            <li>10+ ani experiență combinată</li>
+            <li>Proiecte lansate în multiple industrii</li>
+            <li>Soluții personalizate și suport post-lansare</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="reclama" class="section promo">
+      <div class="container promo-inner">
+        <div class="promo-text">
+          <h2>Reclamă — Aurora Tech</h2>
+          <p><strong>Aurora Tech</strong> livrează soluții web și mobile care cresc performanța afacerilor. Fie că ai o mică firmă locală sau un startup tech, oferim pachete adaptate: analiză gratuită inițială, prototip în 2 săptămâni și suport continuu.</p>
+          <ul>
+            <li>Audit gratuit al site-ului</li>
+            <li>Pachete transparente — fără costuri ascunse</li>
+            <li>Livrare rapidă și comunicare clară</li>
+          </ul>
+          <p class="promo-cta">
+            <a href="mailto:contact@auroratech.example" class="btn">Contactează-ne</a>
+            <a href="#contact" class="btn ghost">Solicită ofertă</a>
+          </p>
+        </div>
+
+        <aside class="promo-card" aria-hidden="true">
+          <div class="logo-badge">Aurora<span>Tech</span></div>
+          <p class="big">Transformă-ți prezența online.<br><strong>Rezultate reale — clienți mulțumiți.</strong></p>
+          <p class="muted small">Ofertă specială pentru primele 5 proiecte: -15%.</p>
+        </aside>
+      </div>
+    </section>
+
+<section id="contact" class="section contact">
+  <div class="container">
+    <h2 class="section-title">Contact</h2>
+    <div class="contact-grid">
+      <div>
+        <p class="muted">Ne poți scrie la:</p>
+        <p><strong>contact@auroratech.com</strong></p>
+        <p class="muted">sau suna la</p>
+        <p><strong>+373 78701253</strong></p>
+      </div>
+      <form class="contact-form" action="#" novalidate>
+        <label>
+          <span class="label-text">Nume</span>
+          <input type="text" placeholder="Numele tău" />
+        </label>
+        <label>
+          <span class="label-text">Email</span>
+          <input type="email" placeholder="email@exemplu.com" />
+        </label>
+        <label>
+          <span class="label-text">Mesaj</span>
+          <textarea rows="4" placeholder="Despre ce e vorba..."></textarea>
+        </label>
+        <p><button class="btn" type="submit">Trimite</button></p>
+      </form>
+    </div>
+
+</section>
+</main>
+
+ 
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Aurora Tech — Toate drepturile rezervate</p>
+    </div>
+  </footer>
+
